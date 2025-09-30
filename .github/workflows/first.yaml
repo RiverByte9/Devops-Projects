@@ -8,7 +8,7 @@ on:
 
 # definig a env
 env:
-  MY__WORKFLOW_ENV_VAR: "This is an  workflow environment variable"
+  MY_WORKFLOW_ENV_VAR: "This is an  workflow environment variable"
 
 jobs:
   job1:
